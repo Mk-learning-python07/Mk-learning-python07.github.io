@@ -1,0 +1,6 @@
+# Covers everything on mk-learning-python07.github.io, including the portfolio and the
+# Dynamic Column Breakthrough Simulator, which are served from their own repositories.
+User-agent: *
+Allow: /
+
+Sitemap: https://mk-learning-python07.github.io/muthukrishnan.github.com/sitemap.xml
