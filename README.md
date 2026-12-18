@@ -8,4 +8,3 @@ Root of my GitHub Pages address. It holds only:
 - Google Search Console verification file (google*.html), once added
 
 The portfolio and the Dynamic Column Breakthrough Simulator are served from their own repositories.
-Do not add folders named `muthukrishnan.github.com` or `dynamic-column-breakthrough` here.
